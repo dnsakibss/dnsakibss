@@ -16,6 +16,7 @@
 
 <a href="https://github.com/dnsakibss/graphics-project"><img src="./assets/card-port-calder.svg" width="414" alt="Port Calder: open-world driving in real Bangladeshi streets, in C++ and OpenGL"></a>
 <a href="https://github.com/dnsakibss/FinanceCoach"><img src="./assets/card-finance-coach.svg" width="414" alt="Finance Coach: shows where your money went each month, in C# and Blazor"></a>
+<a href="https://github.com/dnsakibss/money-tracker"><img src="./assets/card-money-tracker.svg" width="414" alt="Money Tracker: a spending diary in taka for Android and the web, in Bangla and English, built with Flutter"></a>
 <a href="https://github.com/dnsakibss/velocity-rush"><img src="./assets/card-velocity-rush.svg" width="414" alt="Velocity Rush: 3D racing against the clock on three tracks, in C++ and OpenGL"></a>
 <a href="https://github.com/dnsakibss/todo-tracker"><img src="./assets/card-field-log.svg" width="414" alt="Field Log: daily tasks and notes, in PHP and MySQL"></a>
 <a href="https://github.com/dnsakibss/HABIT_TRACKER_PROJECT"><img src="./assets/card-habit-tracker.svg" width="414" alt="Habit Tracker: daily habits with streaks, in PHP and MySQL"></a>
@@ -41,6 +42,7 @@ See my code in [Python](https://github.com/dnsakibss?tab=repositories&language=p
 
 - **Port Calder:** [download for Windows](https://github.com/dnsakibss/graphics-project/archive/refs/heads/main.zip) or [see how to play](https://github.com/dnsakibss/graphics-project#play-it-on-windows)
 - **Finance Coach:** [set it up](https://github.com/dnsakibss/FinanceCoach#quick-start)
+- **Money Tracker:** [open the app](https://spendingmoney.vercel.app/) or [get it on your phone](https://github.com/dnsakibss/money-tracker#get-it)
 - **Full project pages:** [Wearable Fatigue Detection](https://portfolio-sakib17.vercel.app/project.html?id=wearable-fatigue-detection), [CivicLens 2.0](https://portfolio-sakib17.vercel.app/project.html?id=civiclens-2), [CivicLens](https://portfolio-sakib17.vercel.app/project.html?id=civiclens), [Library System](https://portfolio-sakib17.vercel.app/project.html?id=library-management-system), [4-Scene Transportation](https://portfolio-sakib17.vercel.app/project.html?id=transportation-environment), [Hotel Management](https://portfolio-sakib17.vercel.app/project.html?id=hotel-management-system), [Project Simulator](https://portfolio-sakib17.vercel.app/project.html?id=project-simulator)
 
 </details>
