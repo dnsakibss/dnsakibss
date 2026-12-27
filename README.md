@@ -1,104 +1,59 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,100:004e92&height=220&section=header&text=Nazmus%20Sakib%20Sami&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=AI%20ML%20Engineer%20%E2%80%A2%20Backend%20Developer%20%E2%80%A2%20Problem%20Solver&descAlignY=60&descSize=20" width="100%"/>
-</div>
+<a href="https://portfolio-sakib17.vercel.app"><img src="./assets/header.svg" width="100%" alt="SAKIB, with a heartbeat line running through the name"></a>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=5CE1E6&center=true&vCenter=true&width=650&lines=Training+Models+and+Shipping+Backends;Writing+C%23+and+.NET+APIs;Solving+Problems+in+C%2B%2B;Building+Efficient+Software+Systems" alt="Typing SVG" />
-</div>
+# Nazmus Sakib Sami
 
-<br/>
+I'm a computer science student at AIUB in Dhaka, graduating in 2027. I build machine learning that reads real signals, along with desktop, web and graphics software. I'm looking for an internship or entry-level role in AI/ML or software engineering.
 
-<div align="center">
-  <img src="./hero.svg" width="100%" alt="Nazmus Sakib Sami: AI/ML, .NET backend, algorithms." />
-</div>
+**[Portfolio](https://portfolio-sakib17.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/nazmussakibsami/)** · **[CV](https://github.com/dnsakibss/portfolio/blob/navy-redesign/assets/Nazmus_Sakib_Sami_CV.pdf)**
 
-<br/>
+## Selected projects
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/nazmussakibsami/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-  <a href="https://github.com/dnsakibss"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/></a>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dnsakibss/wearable-fatigue-detection"><img src="./assets/fatigue.jpg" alt="The ESP32 and ECG sensor on a breadboard"></a>
+      <h3><a href="https://github.com/dnsakibss/wearable-fatigue-detection">Wearable Fatigue Detection</a></h3>
+      <p>An ESP32 wearable that reads ECG, pulse and motion, then uses machine learning to spot fatigue. The best model reached 0.939 ROC-AUC in a first test with one person.</p>
+      <p><code>Python</code> <code>scikit-learn</code> <code>ESP32</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dnsakibss/graphics-project"><img src="./assets/port-calder.jpg" alt="Driving under the long flyover in Chattogram"></a>
+      <h3><a href="https://github.com/dnsakibss/graphics-project">Port Calder</a></h3>
+      <p>An open-world driving game set in real streets of Dhaka, Chattogram and Sylhet, with traffic, police chases, weather, and day and night.</p>
+      <p><code>C++</code> <code>OpenGL</code> <code>GLUT</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dnsakibss/FinanceCoach"><img src="./assets/finance-coach.jpg" alt="The Finance Coach dashboard with made-up sample data"></a>
+      <h3><a href="https://github.com/dnsakibss/FinanceCoach">Finance Coach</a></h3>
+      <p>Import a bank statement and see where the money went. It sorts spending into categories, compares months and can explain the month with AI.</p>
+      <p><code>C#</code> <code>.NET 10</code> <code>Blazor</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dnsakibss/CivicLens2.0"><img src="./assets/civiclens.jpg" alt="Overview of CivicLens 2.0 and how a complaint moves through it"></a>
+      <h3><a href="https://github.com/dnsakibss/CivicLens2.0">CivicLens 2.0</a></h3>
+      <p>A desktop app where citizens report local problems and follow them until they're resolved, with a chat on every complaint and five user roles.</p>
+      <p><code>C#</code> <code>WinForms</code> <code>SQL Server</code></p>
+    </td>
+  </tr>
+</table>
 
-<br/>
+**More:** [Library Management System](https://github.com/dnsakibss/LIBRARY-MANAGEMENT-SYSTEM-Web_Tech_Project) (PHP, MySQL) · [4-Scene Transportation](https://github.com/dnsakibss/4_SCENE_OF_TRANSPORTATION_ENVIRONMENT_COMPUTER_GRAPHICS) (C++, OpenGL) · [Hotel Management System](https://github.com/dnsakibss/HOTEL-MANAGEMENT-SYSTEM) (Java) · [Project Simulator](https://github.com/dnsakibss/Project-Simulator) (UML, testing)
 
----
+## Published research
 
-<h2 align="center">👋 About Me</h2>
+- [Design and Development of Bio-Degradable IoT Systems for Sustainable Green Energy Monitoring and Management](https://ieeexplore.ieee.org/document/11491535), co-author, IEEE ICCIT 2025
+- [Cox's Bazar & the Blue Flag Standard: A Study on Coastal Tourism Sustainability](https://www.researchgate.net/publication/411190387_Cox's_bazar_the_blue_flag_standard_a_study_on_coastal_tourism_sustainability), co-author, ICEBTM 2025
 
-<p align="center">
-I'm a Computer Science and Engineering student aiming to become an <b>AI / Machine Learning Engineer</b>.<br/>
-I build <b>backend systems</b> in C# and .NET, and sharpen my thinking with <b>algorithms and competitive programming</b>.<br/>
-My goal is to combine solid software engineering with AI to ship useful, efficient products.
-</p>
+## What I work with
 
----
+- **Languages:** Python, C++, C#, Java, PHP, SQL
+- **Machine learning:** scikit-learn, XGBoost, CatBoost, NLP, computer vision
+- **Software:** .NET, WinForms, SQL Server, MySQL, OpenGL, Docker, Git
+- **Hardware:** ESP32, ECG, pulse and motion sensors
 
-<h2 align="center">🛠️ Technical Arsenal</h2>
-
-<div align="center">
-  <img src="./arsenal.svg" width="100%" alt="Languages: C++, C#, Python, Java, SQL, PHP. AI and data: machine learning, algorithms, MySQL, MongoDB, SQL Server. Backend and tools: .NET, MVC, Git, GitHub, Docker, Linux, VS Code, Visual Studio." />
-</div>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,cs,python,java,php,mysql,mongodb,git,github,vscode,visualstudio,docker,linux&perline=7" />
-  </a>
-</p>
-
----
-
-<h2 align="center">💻 Projects</h2>
-
-<div align="center">
-  <img src="./projects.svg" width="100%" alt="Hotel Management System, Project Simulator, 4-Scene Transportation, Library Management System, CivicLens, CivicLens 2.0, Wearable Fatigue Detection." />
-</div>
-
-<p align="center">
-  <a href="https://github.com/dnsakibss/HOTEL-MANAGEMENT-SYSTEM"><b>Hotel Management</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/dnsakibss/Project-Simulator"><b>Project Simulator</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/dnsakibss/4_SCENE_OF_TRANSPORTATION_ENVIRONMENT_COMPUTER_GRAPHICS"><b>4-Scene Transportation</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/dnsakibss/LIBRARY-MANAGEMENT-SYSTEM-Web_Tech_Project"><b>Library Management</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/dnsakibss/CivicLens"><b>CivicLens</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/dnsakibss/CivicLens2.0"><b>CivicLens 2.0</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/dnsakibss/wearable-fatigue-detection"><b>Wearable Fatigue Detection</b></a>
-</p>
-
----
-
-<h2 align="center">🎓 Academic Journey</h2>
-
-<div align="center">
-  <img src="./academic.svg" width="100%" alt="B.Sc. in CSE at AIUB, in progress. Currently focused on AI/ML and backend development." />
-</div>
-
----
-
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/dnsakibss/dnsakibss/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
-</div>
-
----
-
-<h2 align="center">📊 GitHub Activity</h2>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dnsakibss&theme=tokyonight" alt="GitHub Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dnsakibss&theme=tokyonight" alt="Most Used Languages"/>
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dnsakibss&theme=tokyonight" alt="Repos Per Language"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dnsakibss&theme=tokyonight&utcOffset=6" alt="Productive Time"/>
-  <br/><br/>
-   <img src="https://streak-stats.demolab.com/?user=dnsakibss&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./closing.svg" width="100%" alt="Always learning. Always shipping." />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,100:004e92&height=100&section=footer"/>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dnsakibss/dnsakibss/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/dnsakibss/dnsakibss/output/github-snake.svg" width="100%" alt="A snake eating my GitHub contribution graph">
+</picture>
