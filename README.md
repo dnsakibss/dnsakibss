@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://portfolio-sakib17.vercel.app/"><picture><source media="(max-width: 700px)" srcset="./assets/banner-phone.svg"><img src="./assets/banner.svg" width="100%" alt="Nazmus Sakib Sami. Machine learning, games and graphics, web and desktop apps. Computer science student at AIUB in Dhaka, class of 2027, open to internships."></picture></a>
+<a href="https://portfolio-sakib17.vercel.app/"><picture><source media="(max-width: 700px)" srcset="./assets/banner-phone.svg"><img src="./assets/banner.svg" width="100%" alt="Nazmus Sakib Sami, with a portrait made of blue squares. Machine learning, games and graphics, web and desktop apps. Computer science student at AIUB in Dhaka, class of 2027, open to internships."></picture></a>
 
 <a href="https://portfolio-sakib17.vercel.app/"><img src="./assets/btn-portfolio.svg" height="42" alt="Portfolio"></a>
 <a href="https://portfolio-sakib17.vercel.app/#home"><img src="./assets/btn-assistant.svg" height="42" alt="Ask my AI assistant"></a>
