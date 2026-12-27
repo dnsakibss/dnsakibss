@@ -43,6 +43,7 @@ See my code in [Python](https://github.com/dnsakibss?tab=repositories&language=p
 - **Port Calder:** [download for Windows](https://github.com/dnsakibss/graphics-project/archive/refs/heads/main.zip) or [see how to play](https://github.com/dnsakibss/graphics-project#play-it-on-windows)
 - **Finance Coach:** [set it up](https://github.com/dnsakibss/FinanceCoach#quick-start)
 - **Money Tracker:** [open the app](https://spendingmoney.vercel.app/) or [get it on your phone](https://github.com/dnsakibss/money-tracker#get-it)
+- **Emoji Sentiment Prediction:** [read the paper](https://github.com/dnsakibss/emoji-sentiment-prediction/blob/main/A_Comparative_Study_of_Classical_ML_Models_for_Emoji_Sentiment_Prediction.pdf) or [see the results](https://github.com/dnsakibss/emoji-sentiment-prediction#results)
 - **Full project pages:** [Wearable Fatigue Detection](https://portfolio-sakib17.vercel.app/project.html?id=wearable-fatigue-detection), [CivicLens 2.0](https://portfolio-sakib17.vercel.app/project.html?id=civiclens-2), [CivicLens](https://portfolio-sakib17.vercel.app/project.html?id=civiclens), [Library System](https://portfolio-sakib17.vercel.app/project.html?id=library-management-system), [4-Scene Transportation](https://portfolio-sakib17.vercel.app/project.html?id=transportation-environment), [Hotel Management](https://portfolio-sakib17.vercel.app/project.html?id=hotel-management-system), [Project Simulator](https://portfolio-sakib17.vercel.app/project.html?id=project-simulator)
 
 </details>
