@@ -4,7 +4,7 @@
 
 <a href="https://portfolio-sakib17.vercel.app/"><img src="./assets/btn-portfolio.svg" height="42" alt="Portfolio"></a>
 <a href="https://portfolio-sakib17.vercel.app/#home"><img src="./assets/btn-assistant.svg" height="42" alt="Ask my AI assistant"></a>
-<a href="https://github.com/dnsakibss/portfolio/blob/navy-redesign/assets/Nazmus_Sakib_Sami_CV.pdf"><img src="./assets/btn-cv.svg" height="42" alt="Read my CV"></a>
+<a href="https://portfolio-sakib17.vercel.app/assets/Nazmus_Sakib_Sami_CV.pdf"><img src="./assets/btn-cv.svg" height="42" alt="Read my CV"></a>
 <a href="https://www.linkedin.com/in/nazmussakibsami/"><img src="./assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
 <a href="https://portfolio-sakib17.vercel.app/#contact"><img src="./assets/btn-contact.svg" height="42" alt="Contact me"></a>
 
@@ -20,7 +20,6 @@
 <a href="https://github.com/dnsakibss/todo-tracker"><img src="./assets/card-field-log.svg" width="414" alt="Field Log: daily tasks and notes, in PHP and MySQL"></a>
 <a href="https://github.com/dnsakibss/HABIT_TRACKER_PROJECT"><img src="./assets/card-habit-tracker.svg" width="414" alt="Habit Tracker: daily habits with streaks, in PHP and MySQL"></a>
 <a href="https://github.com/dnsakibss/Project-Simulator"><img src="./assets/card-simulator.svg" width="414" alt="Project Simulator: diagrams, requirements and tests for CivicLens"></a>
-<a href="https://github.com/dnsakibss/portfolio"><img src="./assets/card-portfolio.svg" width="414" alt="Portfolio Website: my site, with an AI assistant you can talk to"></a>
 
 <h2><img src="./assets/head-research.svg" width="100%" alt="Research"></h2>
 
