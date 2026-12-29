@@ -6,7 +6,7 @@
 <a href="https://portfolio-sakib17.vercel.app/#home"><img src="./assets/btn-assistant.svg" height="42" alt="Ask my AI assistant"></a>
 <a href="https://portfolio-sakib17.vercel.app/assets/Nazmus_Sakib_Sami_CV.pdf"><img src="./assets/btn-cv.svg" height="42" alt="Read my CV"></a>
 <a href="https://www.linkedin.com/in/nazmussakibsami/"><img src="./assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
-<a href="https://portfolio-sakib17.vercel.app/#contact"><img src="./assets/btn-contact.svg" height="42" alt="Contact me"></a>
+<a href="https://portfolio-sakib17.vercel.app/contact.html"><img src="./assets/btn-contact.svg" height="42" alt="Contact me"></a>
 
 <h2><img src="./assets/head-projects.svg" width="100%" alt="Project timeline"></h2>
 
@@ -14,6 +14,8 @@
 
 <h2><img src="./assets/head-more-projects.svg" width="100%" alt="More projects"></h2>
 
+<a href="https://prostate-mri-sequence-classifier.vercel.app"><img src="./assets/card-prostate-mri.svg" width="414" alt="Prostate MRI Sequence Classifier: tells if a prostate MRI slice is T2, DWI or ADC, in Python and PyTorch. Team research, with a live demo that runs in the browser. It does not look for cancer."></a>
+<a href="https://makeitgo-rose.vercel.app"><img src="./assets/card-makeitgo.svg" width="414" alt="MakeItGo: shares files, code, text and links with one short link, and has live chat rooms, built with Next.js"></a>
 <a href="https://github.com/dnsakibss/graphics-project"><img src="./assets/card-port-calder.svg" width="414" alt="Port Calder: open-world driving in real Bangladeshi streets, in C++ and OpenGL"></a>
 <a href="https://github.com/dnsakibss/FinanceCoach"><img src="./assets/card-finance-coach.svg" width="414" alt="Finance Coach: shows where your money went each month, in C# and Blazor"></a>
 <a href="https://github.com/dnsakibss/money-tracker"><img src="./assets/card-money-tracker.svg" width="414" alt="Money Tracker: a spending diary in taka for Android and the web, in Bangla and English, built with Flutter"></a>
@@ -21,6 +23,8 @@
 <a href="https://github.com/dnsakibss/todo-tracker"><img src="./assets/card-field-log.svg" width="414" alt="Field Log: daily tasks and notes, in PHP and MySQL"></a>
 <a href="https://github.com/dnsakibss/HABIT_TRACKER_PROJECT"><img src="./assets/card-habit-tracker.svg" width="414" alt="Habit Tracker: daily habits with streaks, in PHP and MySQL"></a>
 <a href="https://github.com/dnsakibss/Project-Simulator"><img src="./assets/card-simulator.svg" width="414" alt="Project Simulator: diagrams, requirements and tests for CivicLens"></a>
+
+<sub>MRI scans in the picture: PI-CAI (Saha et al., CC BY-NC 4.0) and ProstateX (Litjens et al., CC BY 3.0)</sub>
 
 <h2><img src="./assets/head-research.svg" width="100%" alt="Research"></h2>
 
@@ -40,6 +44,8 @@ See my code in [Python](https://github.com/dnsakibss?tab=repositories&language=p
 <details>
 <summary><b>Play, set up or read about a project</b></summary>
 
+- **Prostate MRI Sequence Classifier:** [try the demo](https://prostate-mri-sequence-classifier.vercel.app). Team research at AIUB with Kanij Fatima Bushra, Afroza Amin and Raiyan Yusuf, supervised by S M Abdullah Shafi. It is for research only, does not look for cancer, and still misses about half of the DWI slices on PI-CAI, scans from other hospitals.
+- **MakeItGo:** [share something](https://makeitgo-rose.vercel.app)
 - **Port Calder:** [download for Windows](https://github.com/dnsakibss/graphics-project/archive/refs/heads/main.zip) or [see how to play](https://github.com/dnsakibss/graphics-project#play-it-on-windows)
 - **Finance Coach:** [set it up](https://github.com/dnsakibss/FinanceCoach#quick-start)
 - **Money Tracker:** [open the app](https://spendingmoney.vercel.app/) or [get it on your phone](https://github.com/dnsakibss/money-tracker#get-it)
